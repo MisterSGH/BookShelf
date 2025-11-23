@@ -1,0 +1,52 @@
+# Ignore Android build files
+/build/
+*/build/
+
+# Gradle
+.gradle/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# Local configuration
+local.properties
+*.keystore
+*.jks
+
+# Android Studio files
+.idea/workspace.xml
+.idea/libraries
+.idea/caches
+.idea/modules.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# User-specific configurations
+*.iml
+
+# Log files
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Kotlin build
+*.kotlin_module
+
+# APK files
+*.apk
+*.ap_
+*.aab
+
+# Cache
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Jetpack Compose compiler artifacts
+compose-cache/
+
+# Misc
+.settings/
+out/
